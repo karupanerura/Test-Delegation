@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Test-Delegation/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Test-Delegation/actions)
 # NAME
 
 Test::Delegation - Make easy to test delegation methods
